@@ -1,0 +1,13 @@
+.table th, .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.required {
+    color: red;
+    font-weight: bold;
+}
+
+.is-invalid {
+    border: 1px solid red;
+}
